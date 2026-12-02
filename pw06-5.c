@@ -3,9 +3,9 @@
 
 int main()
 {
-    int num, run = 1;
+    int num;
     double m, v, p;
-    while (run)
+    while (num != 5)
     {
         printf("1. Плотность(масса/объем)\n");
         printf("2. Масса(плотность*объем)\n");
@@ -16,7 +16,8 @@ int main()
         if(scanf("%d", &num) != 1)
         {
             printf("ERROR\n");
-            break;
+            while(getchar()!='\n');
+            continue;;
         }
         switch (num)
         {
@@ -63,7 +64,6 @@ int main()
                 break;
         case 5:
                 printf("Выход\n");
-                run = 0;
                 break;
         default:
             printf("Нет такого:)\n");
